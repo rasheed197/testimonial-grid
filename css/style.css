@@ -43,10 +43,6 @@
   border-radius: 50%;
 }
 
-.testimonial.one img {
-  border: 3px solid hsl(264, 82%, 80%);
-}
-
 .testimonial .name-title {
   text-transform: capitalize;
 }
@@ -68,6 +64,10 @@
 .testimonial p.bio {
   margin-top: 30px;
   color: hsl(0, 0%, 81%);
+}
+
+.testimonial.one img, .testimonial.four img {
+  border: 3px solid hsl(264, 82%, 80%);
 }
 
 .testimonial.one {
